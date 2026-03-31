@@ -1,0 +1,73 @@
+/* --- Template 3: Olivia Schumacher Styles --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap');
+
+:root {
+    --primary-dark: #333;
+    --secondary-dark: #1a1a1a;
+    --text-light: #fff;
+    --text-dark: #444;
+    --accent-color: #6a6a6a; /* Grey accent for buttons/borders */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Roboto', sans-serif; line-height: 1.6; background-color: #f4f4f4; padding: 20px; }
+.resume-container { max-width: 900px; margin: 0 auto; background-color: #fff; display: flex; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); }
+
+/* Left Sidebar */
+.sidebar { width: 35%; background-color: var(--primary-dark); color: var(--text-light); padding: 0; }
+.photo-name-area { text-align: center; padding: 40px 20px; background-color: var(--secondary-dark); }
+#profile-photo { width: 150px; height: 200px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; }
+.name-title-mobile-only { display: none; }
+.sidebar .section { padding: 20px 40px; }
+.contact-header, .section-header { 
+    background-color: var(--accent-color); color: var(--text-light); padding: 10px; text-align: center; 
+    font-weight: 700; margin: 0 -40px 20px -40px; font-size: 0.9em; letter-spacing: 1px; 
+}
+.contact-list, .skills-list { list-style: none; font-size: 0.9em; }
+.contact-list li { margin-bottom: 10px; word-wrap: break-word; }
+.contact-list i { margin-right: 10px; color: #999; }
+.education .degree { margin-bottom: 15px; border-left: 3px solid #666; padding-left: 10px; }
+.education .degree-title { font-weight: 700; font-size: 1em; margin-bottom: 2px; }
+.education .school-dates { font-size: 0.8em; color: #ccc; }
+.skills-list { list-style: disc; margin-left: 20px; }
+
+/* Right Main Area */
+.main-area { width: 65%; padding: 40px; color: var(--text-dark); }
+.header-desktop { padding-bottom: 20px; margin-bottom: 30px; border-bottom: 2px solid #ddd; }
+.header-desktop h1 { font-size: 2.5em; font-weight: 900; margin-bottom: 5px; line-height: 1; }
+.header-desktop p { font-size: 1.1em; font-weight: 400; letter-spacing: 2px; color: #666; }
+
+.main-area .section { margin-bottom: 30px; }
+.section-title { font-size: 1.4em; font-weight: 700; color: var(--primary-dark); border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 15px; letter-spacing: 0.5px; }
+.about-me p { font-size: 0.95em; color: #666; }
+
+/* Work Experience */
+.work-experience .job { margin-bottom: 20px; }
+.job-header { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 5px; }
+.job .company { color: var(--primary-dark); font-size: 1.1em; }
+.job .dates { font-size: 0.9em; color: #777; font-weight: 400; }
+.job-title { font-style: italic; color: var(--accent-color); margin-bottom: 5px; font-size: 0.95em; }
+.job-description { list-style: disc; margin-left: 20px; font-size: 0.9em; color: #666; }
+
+/* References */
+.references .reference-columns { display: flex; justify-content: space-between; }
+.reference-item { width: 48%; font-size: 0.9em; color: #666; line-height: 1.4; }
+.ref-name { font-weight: 700; color: var(--primary-dark); }
+.ref-company { font-weight: 500; color: var(--accent-color); margin-bottom: 5px; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .resume-container { flex-direction: column; }
+    .sidebar, .main-area { width: 100%; }
+    .header-desktop { display: none; }
+    .photo-name-area { display: flex; align-items: center; text-align: left; }
+    .profile-photo { margin-right: 20px; margin-bottom: 0; }
+    .name-title-mobile-only { display: block; color: var(--text-light); }
+    .name-title-mobile-only h1 { font-size: 1.8em; }
+    .name-title-mobile-only p { font-size: 1em; letter-spacing: 1px; }
+    .sidebar .section { padding: 20px; }
+    .contact-header, .section-header { margin: 0 0 15px 0; }
+    .main-area { padding: 20px; }
+    .references .reference-columns { flex-direction: column; }
+    .reference-item { width: 100%; margin-bottom: 15px; }
+}

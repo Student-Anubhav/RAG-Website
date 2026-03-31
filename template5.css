@@ -1,0 +1,48 @@
+/* --- Template 5: Olivia Wilson (Modern Header) Styles --- */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap');
+:root {
+    --primary-text: #222;
+    --secondary-text: #555;
+    --border-color: #ddd;
+    --accent-color: #000;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; line-height: 1.6; background-color: #f8f8f8; padding: 20px; }
+.resume-container { max-width: 900px; margin: 0 auto; background-color: #fff; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); }
+.header-section { display: flex; align-items: center; padding: 30px 40px; border-bottom: 1px solid var(--border-color); }
+.photo-area { margin-right: 20px; }
+#profile-photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; }
+.name-title-area { flex-grow: 1; }
+.name-title-area h1 { font-size: 1.8em; font-weight: 700; color: var(--primary-text); margin-bottom: 2px; margin-left: 5px; }
+.name-title-area p { font-size: 1em; font-weight: 400; color: var(--secondary-text); }
+.contact-header { font-size: 0.9em; display: flex; flex-direction: column; text-align: right; color: var(--secondary-text); }
+.contact-item i { margin-right: 5px; color: var(--primary-text); }
+.main-content { display: flex; }
+.column { padding: 40px; }
+.left-column { width: 40%; border-right: 1px solid var(--border-color); }
+.right-column { width: 60%; }
+.section { margin-bottom: 30px; }
+.section-title { font-size: 1.2em; font-weight: 700; color: var(--accent-color); border-bottom: 2px solid var(--border-color); padding-bottom: 5px; margin-bottom: 15px; text-transform: uppercase; }
+.education .entry { margin-bottom: 15px; }
+.education .school { font-size: 1em; font-weight: 600; color: var(--primary-text); }
+.education .details { font-size: 0.9em; color: var(--secondary-text); }
+.education .dates { font-size: 0.8em; color: var(--secondary-text); }
+.expertise ul, .language ul { list-style: disc; margin-left: 20px; font-size: 0.9em; }
+.profile p { font-size: 0.95em; color: var(--secondary-text); }
+.job { margin-bottom: 20px; border-left: 2px solid var(--accent-color); padding-left: 10px; }
+.job-header { display: flex; justify-content: space-between; align-items: center; }
+.job .company { font-size: 1em; font-weight: 700; color: var(--primary-text); }
+.job .dates { font-size: 0.85em; color: var(--secondary-text); font-weight: 600; }
+.job-title { font-size: 0.95em; color: var(--secondary-text); margin-bottom: 5px; }
+.job-description { list-style: disc; margin-left: 20px; font-size: 0.9em; color: var(--secondary-text); }
+.references .reference-columns { display: flex; justify-content: space-between; margin-top: 15px; }
+.reference-item { width: 48%; font-size: 0.9em; line-height: 1.4; color: var(--secondary-text); }
+.ref-name { font-weight: 700; color: var(--primary-text); }
+.ref-company { font-weight: 600; }
+@media (max-width: 768px) {
+    .header-section { flex-direction: column; text-align: center; }
+    .photo-area { margin-bottom: 10px; margin-right: 0; }
+    .contact-header { flex-direction: row; justify-content: space-around; width: 100%; margin-top: 10px; }
+    .main-content { flex-direction: column; }
+    .left-column, .right-column { width: 100%; border-right: none; padding: 20px; }
+}

@@ -1,0 +1,86 @@
+/* --- Template 4: Donna Stroupe Styles --- */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #5d6d7c; /* Dark Blue/Grey */
+    --sidebar-bg: #eef2f5; /* Light Grey/Blue for sidebar */
+    --text-dark: #333;
+    --text-light: #555;
+    --accent-grey: #888;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; line-height: 1.6; background-color: #f4f4f4; padding: 20px; }
+.resume-container { max-width: 850px; margin: 0 auto; background-color: #fff; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+
+/* Header */
+.header { display: flex; align-items: center; background-color: #fff; padding: 30px 40px; border-bottom: 5px solid var(--sidebar-bg); }
+.photo-area { margin-right: 30px; }
+#profile-photo { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; border: 3px solid var(--sidebar-bg); }
+.name-title-area h1 { font-size: 2.5em; font-weight: 500; color: var(--primary-color); margin-bottom: 5px; letter-spacing: 1px; }
+.name-title-area p { font-size: 1.1em; font-weight: 400; color: var(--accent-grey); }
+
+/* Main Layout */
+.main-content { display: flex; }
+
+/* Left Sidebar */
+.sidebar { width: 35%; background-color: var(--sidebar-bg); color: var(--text-dark); padding: 40px 30px; }
+.sidebar .section { margin-bottom: 30px; }
+.sidebar .section-title { font-size: 1.2em; font-weight: 600; color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 5px; margin-bottom: 15px; }
+
+/* Contact Icons (Using CSS for placeholder circles) */
+.contact-list { list-style: none; font-size: 0.9em; }
+.contact-list li { margin-bottom: 15px; display: flex; align-items: center; }
+.icon-placeholder {
+    display: inline-block; width: 18px; height: 18px; margin-right: 10px; 
+    background-color: var(--primary-color); border-radius: 50%; 
+}
+/* You would use background-image or font-icons here for actual icons */
+
+/* Education */
+.education .entry { margin-bottom: 15px; }
+.education .entry-dates { font-size: 0.85em; color: var(--accent-grey); }
+.education .entry-title { font-weight: 600; font-size: 1em; color: var(--text-dark); margin-top: 3px; }
+.education .entry-subtitle { font-size: 0.9em; color: var(--text-light); }
+
+/* Skills & Language */
+.skills ul, .language ul { list-style: none; font-size: 0.9em; }
+.skills ul li, .language ul li { margin-bottom: 8px; padding-left: 15px; position: relative; }
+.skills ul li::before, .language ul li::before { content: "•"; color: var(--primary-color); font-size: 1.2em; font-weight: 700; position: absolute; left: 0; }
+
+/* Right Main Area */
+.main-area { width: 65%; padding: 40px; }
+.main-area .section { margin-bottom: 30px; }
+.main-area .section-title { font-size: 1.4em; font-weight: 600; color: var(--primary-color); border-bottom: 1px solid #ddd; padding-bottom: 5px; margin-bottom: 20px; letter-spacing: 0.5px; }
+
+/* About Me */
+.about-me p { font-size: 0.95em; color: var(--text-light); }
+
+/* Work Experience */
+.work-experience .job { margin-bottom: 25px; }
+.job-header { display: flex; justify-content: space-between; align-items: flex-end; }
+.job .job-title { font-size: 1.1em; font-weight: 600; color: var(--text-dark); }
+.job .job-dates { font-size: 0.85em; color: var(--accent-grey); font-weight: 500; }
+.job .company-name { font-style: italic; color: var(--primary-color); margin-bottom: 5px; font-size: 0.95em; }
+.job-description { list-style: disc; margin-left: 20px; font-size: 0.9em; color: var(--text-light); }
+
+/* References */
+.references .reference-columns { display: flex; justify-content: space-between; }
+.reference-item { width: 48%; font-size: 0.85em; line-height: 1.4; color: var(--text-light); }
+.ref-name { font-weight: 600; color: var(--primary-color); margin-bottom: 3px; }
+.ref-company { font-style: italic; margin-bottom: 5px; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header { flex-direction: column; text-align: center; padding: 20px; }
+    .photo-area { margin-right: 0; margin-bottom: 15px; }
+    .name-title-area h1 { font-size: 2em; }
+    .name-title-area p { font-size: 1em; }
+
+    .main-content { flex-direction: column; }
+    .sidebar, .main-area { width: 100%; padding: 20px; }
+    .sidebar { order: 1; }
+    .main-area { order: 2; }
+    .references .reference-columns { flex-direction: column; }
+    .reference-item { width: 100%; margin-bottom: 15px; }
+}

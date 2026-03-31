@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donna Stroupe - Sales Representative</title>
+    <link rel="stylesheet" href="TEMPLATE/template3/template3.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="template3.js"></script>
+</head>
+<body>
+    <div class="resume-container">
+        <header class="header">
+            <div class="photo-area">
+                <img src="template.png" alt="Donna Stroupe Photo" id="profile-photo">
+            </div>
+            <div class="name-title-area">
+                <h1 class="editable-name" contenteditable="true">DONNA STROUPE</h1>
+                <p class="editable-title" contenteditable="true">Sales Representative</p>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <div class="section contact">
+                    <ul class="contact-list">
+                        <li class="editable-contact-phone" contenteditable="true"><span class="icon-placeholder phone"></span> +123-456-7890</li>
+                        <li class="editable-contact-email" contenteditable="true"><span class="icon-placeholder email"></span> hello@reallygreatsite.com</li>
+                        <li class="editable-contact-address" contenteditable="true"><span class="icon-placeholder location"></span> 123 Anywhere St, Any City, ST 12345</li>
+                    </ul>
+                </div>
+
+                <div class="section education">
+                    <h2 class="section-title">EDUCATION</h2>
+                    <div class="entry editable-degree-1">
+                        <p class="entry-dates" contenteditable="true">Aug 2018 - present</p>
+                        <p class="entry-title" contenteditable="true">BA Sales and Commerce</p>
+                        <p class="entry-subtitle" contenteditable="true">Wardlore University</p>
+                    </div>
+                    <div class="entry editable-degree-2">
+                        <p class="entry-dates" contenteditable="true">2011 - 2015</p>
+                        <p class="entry-title" contenteditable="true">BA Sales and Commerce</p>
+                        <p class="entry-subtitle" contenteditable="true">Wardlore University</p>
+                    </div>
+                </div>
+
+                <div class="section skills">
+                    <h2 class="section-title">SKILLS</h2>
+                    <ul class="editable-skills">
+                        <li contenteditable="true">Fast-moving Consumer Goods</li>
+                        <li contenteditable="true">Packaged Consumer Goods</li>
+                        <li contenteditable="true">Sales</li>
+                        <li contenteditable="true">Corporate sales account management</li>
+                        <li contenteditable="true">Experience in retail</li>
+                    </ul>
+                </div>
+
+                <div class="section language">
+                    <h2 class="section-title">LANGUAGE</h2>
+                    <ul class="editable-languages">
+                        <li contenteditable="true">English</li>
+                        <li contenteditable="true">French</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="main-area">
+                <div class="section about-me">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="editable-about-summary" contenteditable="true">I am a Sales Representative is a professional who initializes and manages relationships with customers. They serve as their point of contact and lead from initial outreach through the making of the final purchase by them or someone in their household.</p>
+                </div>
+
+                <div class="section work-experience">
+                    <h2 class="section-title">WORK EXPERIENCE</h2>
+
+                    <div class="job editable-job-1">
+                        <div class="job-header">
+                            <h3 class="job-title" contenteditable="true">Consumer Goods Seller</h3>
+                            <span class="job-dates" contenteditable="true">Aug 2018 - present</span>
+                        </div>
+                        <p class="company-name" contenteditable="true">Timmerman Industries</p>
+                        <ul class="job-description">
+                            <li contenteditable="true">Offer packaged goods packages to corporate and clients</li>
+                            <li contenteditable="true">Meet with clients every quarter to update or renew services</li>
+                            <li contenteditable="true">Train junior sales agents</li>
+                        </ul>
+                    </div>
+                    <div class="job editable-job-2">
+                        <div class="job-header">
+                            <h3 class="job-title" contenteditable="true">FMCG Sales Agent</h3>
+                            <span class="job-dates" contenteditable="true">Jul 2015 - Aug 2018</span>
+                        </div>
+                        <p class="company-name" contenteditable="true">Timmerman Industries</p>
+                        <ul class="job-description">
+                            <li contenteditable="true">Visited corporate client offices to offer latest products</li>
+                            <li contenteditable="true">Built relationships with clients to maintain sales goals and create new opportunities</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="section references">
+                    <h2 class="section-title">REFERENCES</h2>
+                    <div class="reference-columns">
+                        <div class="reference-item editable-reference-1">
+                            <p class="ref-name" contenteditable="true">Estelle Darcy</p>
+                            <p class="ref-company" contenteditable="true">Wardlore Inc. / CEO</p>
+                            <p class="ref-contact-phone" contenteditable="true">Phone: +123-456-7890</p>
+                            <p class="ref-contact-email" contenteditable="true">Email: hello@reallygreatsite.com</p>
+                        </div>
+                        <div class="reference-item editable-reference-2">
+                            <p class="ref-name" contenteditable="true">Harper Russo</p>
+                            <p class="ref-company" contenteditable="true">Wardlore Inc. / CEO</p>
+                            <p class="ref-contact-phone" contenteditable="true">Phone: +123-456-7890</p>
+                            <p class="ref-contact-email" contenteditable="true">Email: hello@reallygreatsite.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => { 
+                navigator.serviceWorker.register('/service-worker.js')
+                    .then(reg => console.log('Service Worker Registered!'))
+                    .catch(err => console.error('Registration failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>

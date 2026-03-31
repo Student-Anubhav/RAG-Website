@@ -1,0 +1,297 @@
+/* --- Global Styles and Reset --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+:root {
+    --primary-color: #3f5161; /* Dark Grey/Blue for sidebar */
+    --secondary-color: #557088; /* Slightly lighter shade */
+    --text-dark: #333;
+    --text-light: #fff;
+    --section-heading-color: #555;
+    --border-color: #ddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.resume-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Header --- */
+.header {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 20px 40px;
+}
+
+.header h1 {
+    font-size: 2.2em;
+    font-weight: 700;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+     text-align: center;
+}
+
+.header p {
+    font-size: 1.1em;
+    font-weight: 300;
+    letter-spacing: 2px;
+     text-align: center;
+}
+
+/* --- Main Layout --- */
+.main-content {
+    display: flex;
+}
+
+/* --- Left Sidebar --- */
+.sidebar {
+    width: 35%;
+    background-color: #fff; /* Sidebar background is white for contact section */
+    color: var(--text-dark);
+    padding: 0 0 40px 0;
+    border-right: 1px solid var(--border-color);
+}
+
+/* Styling for the background of photo and the whole left column */
+.photo-area {
+    background-color: var(--primary-color);
+    padding: 40px 0;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%); /* Slanted bottom edge for visual effect */
+    margin-bottom: 20px;
+}
+
+#profile-photo {
+    width: 200px;
+    height: 170px;
+    border-radius: 20%;
+    object-fit: cover;
+    border: 2px solid var(--text-light);
+}
+
+.sidebar .section {
+    padding: 0 40px;
+    margin-bottom: 30px;
+}
+
+.sidebar .section-title {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.sidebar ul {
+    list-style: none;
+    font-size: 0.9em;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+    color: #666;
+}
+
+.sidebar li i {
+    color: var(--secondary-color);
+    margin-right: 10px;
+    width: 15px; /* Alignment */
+}
+
+.skills ul, .languages ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.skills ul li, .languages ul li {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.reference p {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+.reference p strong {
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+
+/* --- Right Main Area --- */
+.main-area {
+    width: 65%;
+    padding: 40px 40px 40px 30px;
+}
+
+.main-area .section {
+    margin-bottom: 30px;
+    padding-left: 50px; /* Space for the vertical timeline line */
+    position: relative;
+}
+
+.section-heading {
+    font-size: 1.5em;
+    font-weight: 500;
+    color: var(--text-dark);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Timeline Style */
+.main-area .section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 17px; /* Position of the vertical line */
+    height: 100%;
+    width: 2px;
+    background-color: var(--border-color);
+}
+
+.section-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35px;
+    height: 35px;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9em;
+    z-index: 1;
+}
+
+/* Profile Section */
+.profile p {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* Work Experience and Education */
+.job, .degree {
+    margin-bottom: 20px;
+    position: relative;
+    padding-left: 10px; /* Indentation for content inside the section */
+}
+
+/* Timeline dots for Jobs/Degrees */
+.job::before, .degree::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    left: -33px; /* Adjusting position relative to the main vertical line */
+    width: 10px;
+    height: 10px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    z-index: 2;
+}
+
+
+.job-header, .degree-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.job .company, .degree .school {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.job .job-title {
+    font-size: 0.95em;
+    font-weight: 400;
+    color: var(--text-dark);
+    margin-top: 2px;
+}
+
+.job .dates, .degree .dates {
+    font-size: 0.85em;
+    color: #888;
+    font-weight: 500;
+}
+
+.job-description {
+    list-style: disc;
+    margin-left: 20px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.job-description li {
+    margin-bottom: 5px;
+}
+
+.education .details {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 2px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+
+    .sidebar, .main-area {
+        width: 100%;
+        padding: 20px;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .sidebar {
+        order: 1; /* Sidebar on top */
+    }
+
+    .main-area {
+        order: 2;
+        padding-left: 20px; /* Remove extra padding for timeline on mobile */
+    }
+
+    .photo-area {
+        clip-path: none;
+    }
+
+    .header {
+        text-align: left;
+    }
+
+    /* Remove timeline effect on mobile for cleaner look */
+    .main-area .section::before,
+    .section-icon,
+    .job::before,
+    .degree::before {
+        display: none;
+    }
+
+    .main-area .section {
+        padding-left: 0;
+    }
+}

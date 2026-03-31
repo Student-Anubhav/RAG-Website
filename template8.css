@@ -1,0 +1,324 @@
+/* === Claudia Alves (Brown Tones with Zigzag) Styles === */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+:root {
+    --primary-brown: #a0816f; /* Main brown color for headers and accents */
+    --light-brown: #e0d4cc;  /* Lighter brown for main background/sections */
+    --dark-text: #333;
+    --light-text: #666;
+    --white-text: #fff;
+    --bg-light: #f7f5f2; /* Very light beige for photo area background */
+    --bullet-brown: #8e7265; /* Specific brown for bullets */
+    --zigzag-bg: #8c7365; /* Darker brown for zigzag elements */
+}
+
+/* Base Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; line-height: 1.6; background-color: #f4f4f4; padding: 20px; }
+.resume-container { 
+    max-width: 850px; 
+    margin: 0 auto; 
+    background-color: var(--light-brown); 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    display: flex; 
+    flex-direction: column;
+    position: relative; /* For absolute positioning of some elements */
+}
+
+/* Top Header Section */
+.top-header {
+    background-color: var(--primary-brown);
+    color: var(--white-text);
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 80%, 0% 100%); /* Angled bottom edge */
+    z-index: 2; /* Ensure it's above other content */
+}
+
+.header-name-title {
+    padding-left: 60px; /* Space for the decorative element */
+}
+
+.top-header h1 {
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 5px;
+    letter-spacing: 1.5px;
+}
+.top-header p {
+    font-size: 1.1em;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Header Decorative Elements (Zigzag & Dots) */
+.header-left::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-left: 30px solid var(--zigzag-bg); /* Darker brown for zigzag */
+    z-index: 3;
+}
+.header-left::after { /* Second layer for zigzag */
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 30px; /* Offset to create layered effect */
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-left: 30px solid var(--primary-brown); /* Same as header background */
+    z-index: 3;
+}
+
+
+.header-right {
+    display: flex;
+    gap: 10px;
+    position: absolute; /* Position relative to .top-header */
+    top: 20px;
+    right: 40px;
+}
+.header-right .dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--dark-text); /* Black dots */
+    border-radius: 50%;
+}
+
+/* Main Content Area */
+.main-content {
+    display: flex;
+    flex-wrap: wrap; /* Allows columns to wrap on smaller screens */
+    padding: 20px 0; /* Vertical padding for content */
+    position: relative;
+    z-index: 1;
+}
+
+.left-column {
+    width: 55%; /* Wider left column */
+    padding: 0 20px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.right-column {
+    width: 45%; /* Narrower right column */
+    padding: 0 40px 20px 20px;
+    background-color: var(--bg-light); /* Light beige background */
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative; /* For decorative X's */
+}
+
+/* Section Headings with Zigzag */
+.section-heading-zigzag {
+    background-color: var(--primary-brown);
+    color: var(--white-text);
+    padding: 8px 15px;
+    font-size: 1em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    margin-bottom: 15px;
+    clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%); /* Right pointed zigzag */
+    padding-right: 30px; /* Space for the point */
+}
+
+/* Ensure text is inside the clipped path */
+.section-heading-zigzag h3 {
+    position: relative;
+    z-index: 1;
+}
+
+/* About Me Section */
+.about-me p {
+    font-size: 0.9em;
+    color: var(--light-text);
+}
+
+/* Experience Section */
+.job-item {
+    margin-bottom: 15px;
+    padding-left: 20px;
+    position: relative;
+}
+.job-item .bullet {
+    width: 8px;
+    height: 8px;
+    background-color: var(--bullet-brown); /* Brown bullet */
+    border-radius: 50%;
+    position: absolute;
+    left: 0;
+    top: 5px;
+}
+.job-item p {
+    font-size: 0.9em;
+    color: var(--light-text);
+}
+.job-item .company {
+    font-weight: 700;
+    color: var(--dark-text);
+}
+.job-item .role {
+    font-weight: 600;
+}
+.job-item .dates {
+    font-size: 0.8em;
+    color: var(--bullet-brown);
+}
+
+/* Education Section */
+.edu-item {
+    margin-bottom: 15px;
+}
+.edu-item p {
+    font-size: 0.9em;
+    color: var(--light-text);
+}
+.edu-item .school {
+    font-weight: 700;
+    color: var(--dark-text);
+}
+.edu-item .dates {
+    font-size: 0.8em;
+    color: var(--bullet-brown);
+}
+
+/* Decorative X's at bottom left */
+.left-column .deco-x {
+    position: relative;
+    width: 15px;
+    height: 15px;
+    margin-top: 10px; /* Space between X's */
+    font-family: 'Montserrat', sans-serif; /* Use a font that renders X well */
+    color: var(--dark-text);
+    font-weight: 800;
+    font-size: 1em;
+}
+.left-column .deco-x::before {
+    content: 'X';
+    position: absolute;
+}
+.left-column .deco-x:nth-child(1) { top: -20px; left: 0; }
+.left-column .deco-x:nth-child(2) { top: -10px; left: 15px; }
+.left-column .deco-x:nth-child(3) { top: 0px; left: 30px; }
+
+
+/* --- Right Column Content --- */
+
+/* Photo Area */
+.photo-area {
+    text-align: center;
+    padding: 20px 0;
+}
+.profile-photo {
+    width: 1000px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Contact Section */
+.contact ul {
+    list-style: none;
+    font-size: 0.9em;
+    color: var(--light-text);
+}
+.contact li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.contact li i {
+    color: var(--bullet-brown);
+    margin-right: 10px;
+    width: 18px;
+    text-align: center;
+}
+
+/* Skills Section (Progress Bars) */
+.skill-bar-item {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.skill-bar-item p {
+    font-size: 0.9em;
+    color: var(--dark-text);
+    font-weight: 600;
+    width: 80px; /* Fixed width for skill name */
+}
+.bar-container {
+    flex-grow: 1; /* Takes remaining space */
+    background-color: #d1c1b8; /* Lighter background for the bar */
+    border-radius: 5px;
+    height: 10px;
+    position: relative;
+}
+.bar-container .bar {
+    background-color: var(--primary-brown);
+    border-radius: 5px;
+    height: 100%;
+    transition: width 0.5s ease-in-out;
+}
+.skill-bar-item span {
+    font-size: 0.8em;
+    color: var(--light-text);
+    font-weight: 600;
+    width: 30px; /* Space for percentage */
+    text-align: right;
+}
+
+/* Decorative X's at bottom right */
+.right-column .deco-x {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--dark-text);
+    font-weight: 800;
+    font-size: 1em;
+}
+.right-column .deco-x::before {
+   
+    position: absolute;
+}
+.right-column .deco-x:nth-child(1) { bottom: 20px; left: 20px; }
+.right-column .deco-x:nth-child(2) { bottom: 30px; left: 35px; }
+.right-column .deco-x:nth-child(3) { bottom: 40px; left: 50px; }
+
+
+/* === Responsive Adjustments === */
+@media (max-width: 768px) {
+    .main-content { flex-direction: column; }
+    .top-header { padding: 20px; text-align: center; clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%); }
+    .header-left { padding-left: 0; }
+    .header-left::before, .header-left::after { display: none; } /* Hide zigzag on small screens */
+    .header-right { position: static; display: flex; justify-content: center; margin-top: 10px; }
+
+    .left-column, .right-column { width: 100%; padding: 20px; }
+    .photo-area { margin-top: 20px; }
+    .right-column { background-color: var(--light-brown); } /* Change bg for right column on mobile */
+
+    .left-column .deco-x, .right-column .deco-x { display: none; } /* Hide decorative X's on small screens */
+    .skill-bar-item { flex-wrap: wrap; }
+    .skill-bar-item p { width: 100%; margin-bottom: 5px; }
+    .bar-container { width: calc(100% - 40px); } /* Adjust bar width */
+    .skill-bar-item span { width: 30px; }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Login Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="d-flex justify-content-center align-items-center vh-100 m-0 p-0">
+
+<section class="position-relative d-flex justify-content-center align-items-center w-100 vh-100 overflow-hidden">
+
+    <div class="leaves position-absolute w-100 vh-100 d-flex justify-content-center align-items-center">
+        <div class="set position-absolute w-100 h-100 top-0 start-0">
+            <div class="position-absolute start-20"><img src="leaf_01.png" /></div>
+            <div class="position-absolute start-50"><img src="leaf_02.png" /></div>
+            <div class="position-absolute start-70"><img src="leaf_03.png" /></div>
+            <div class="position-absolute start-0"><img src="leaf_04.png" /></div>
+            <div class="position-absolute end-0"><img src="leaf_01.png" /></div>
+            <div class="position-absolute end-0"><img src="leaf_02.png" /></div>
+            <div class="position-absolute start-10"><img src="leaf_03.png" /></div>
+            <div class="position-absolute start-50"><img src="leaf_04.png" /></div>
+        </div>
+    </div>
+
+    <img src="bg.jpg" class="bg position-absolute top-0 start-0 w-100 h-100 object-fit-cover" />
+    <img src="girl.png" class="girl position-absolute" />
+    <img src="trees.png" class="trees position-absolute top-0 start-0 w-100 h-100" />
+
+    <div class="login d-flex flex-column gap-4 p-5 shadow-lg position-relative" style="width:500px; background:rgba(255,255,255,0.25); backdrop-filter:blur(15px); border-radius:20px;">
+
+        <h2 class="text-center fw-semibold" style="color:#8f2c24;">Sign In</h2>
+
+        <div class="inputBox">
+            <input type="text" placeholder="Username" class="form-control py-3">
+        </div>
+
+        <div class="inputBox">
+            <input type="password" placeholder="Password" class="form-control py-3">
+        </div>
+
+        <div class="inputBox">
+            <input type="submit" value="Login" id="btn" class="btn w-100 py-3 text-white" style="background:#8f2c24;">
+        </div>
+
+        <div class="group d-flex justify-content-between">
+            <a href="#" class="text-decoration-none fw-medium" style="color:#8f2c24;">Forget Password</a>
+            <a href="#" class="fw-medium text-decoration-underline" style="color:#8f2c24;">Signup</a>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="login.js"></script>
+
+</body>
+</html>

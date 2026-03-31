@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume Uploader</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <style>
+  .template-card button {
+    opacity: 0;
+    transition: 0.3s;
+  }
+
+  .template-card:hover button {
+    opacity: 1 !important;
+  }
+
+  .template-card:hover img {
+    opacity: 0.3;
+  }
+  
+</style>
+</head>
+
+<body>
+
+<nav class="navbar d-flex align-items-center sticky-top justify-content-between px-5 py-3 bg-secondary position-sticky top-0 shadow">
+  <div class="logo">
+    <img src="image.png" alt="RAG Logo" style="height:60px;">
+  </div>
+
+  <ul class="nav-links d-flex list-unstyled m-0 ms-5 mt-3">
+    
+    <li class="dropdown position-relative mx-5">
+      <a href="#" class="dropbtn text-light text-decoration-none fs-4">Tools ▾</a>
+      <ul class="dropdown-content position-absolute bg-white rounded shadow" style="display:none; min-width:200px;">
+        <li><a href="#" class="text-dark d-block p-3 fs-5">make your cv<br><p>get your job what you want</p></a></li>
+        <li><a href="#" class="text-dark d-block p-3 fs-5"></a></li>
+        <li><a href="#" class="text-dark d-block p-3 fs-5">Tool 3</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown position-relative mx-5">
+      <a href="#" class="dropbtn text-light text-decoration-none fs-4">Resume ▾</a>
+      <ul class="dropdown-content position-absolute bg-white rounded shadow" style="display:none;">
+        <li><a href="#" class="text-dark d-block p-3 fs-5">Upload Resume</a></li>
+        <li><a href="#" class="text-dark d-block p-3 fs-5">Check Score</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown position-relative mx-5">
+      <a href="#" class="dropbtn text-light text-decoration-none fs-4">CV ▾</a>
+      <ul class="dropdown-content position-absolute bg-white rounded shadow" style="display:none;">
+        <li><a href="#" class="text-dark d-block p-3 fs-5">Upload CV</a></li>
+        <li><a href="#" class="text-dark d-block p-3 fs-5">Generate CV</a></li>
+      </ul>
+    </li>
+
+    <li class="dropdown position-relative mx-5">
+      <a href="#" class="dropbtn text-light text-decoration-none fs-4">About ▾</a>
+      <ul class="dropdown-content position-absolute bg-white rounded shadow" style="display:none;">
+        <li><a href="#" class="text-dark d-block p-3 fs-5">Our Team</a></li>
+        <li><a href="#" class="text-dark d-block p-3 fs-5">Contact</a></li>
+      </ul>
+    </li>
+
+  </ul>
+
+  <div class="account-btn">
+    <button class="btn px-4 py-3" style="background:#C4D9FF;">
+      <a href="#" class="text-dark fw-bold text-decoration-none fs-4">My Account</a>
+    </button>
+  </div>
+</nav>
+
+
+
+<main class="main content container-fluid ">
+
+  <div class="box container-fluid p-2 bg-info bg-opacity-25  w-100 mb-5 mt-5 rounded-5  text-center" >
+    <h1 class="mt-3 text-dark" style="font-size:45px;">Use the Templates to make your Resume</h1>
+    <p style="font-size:30px;">Get your dream job by choosing most popular templates on RAG. Choose the templates which are approved by CANVAS and other websites.</p>
+
+    <button class="button mt-4 d-flex justify-content-center align-items-center mx-auto" style="font-size:30px; background:#C4D9FF; border-radius:25px; height:80px; width:40%;">Build Your Resume Now</button>
+
+    <p class="mt-3" style="font-size:30px;">here are some direct job form, skills and templates links which are required for top companies.</p>
+
+    <div class="links d-flex justify-content-center gap-5 mb-5 flex-wrap mt-3">
+      <a href="https://www.dice.com/" class="text-primary fs-4">Google</a>
+      <a href="https://www.microsoft.com/" class="text-primary fs-4">Microsoft</a>
+      <a href="https://www.amazon.jobs" class="text-primary fs-4">Amazon</a>
+      <a href="https://enhancv.com/" class="text-primary fs-4">Facebook</a>
+      <a href="https://paytm.com/" class="text-primary fs-4">Paytm</a>
+      <a href="https://www.yahooinc.com/" class="text-primary fs-4">Yahoo</a>
+    </div>
+  </div>
+
+
+
+<div class=" container-fluid bg-primary rounded-5  bg-opacity-25" >
+  <div class="bg-danger bg-opacity-25 mb-4 rounded-4">
+  <h1 class="text-center" style="font-size:40px;">Select Your Resume Templates.. 👉 </h1>
+  </div>
+<div class="templates d-flex flex-wrap mb-4 gap-4">
+
+  <div class="template-card position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template1.png" class="w-100">
+    <button onclick="selectTemplate('template1')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card col-2 position-relative  bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template2.png" class="w-100">
+    <button onclick="selectTemplate('template2')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card col-2 position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template3.png" class="w-100">
+    <button onclick="selectTemplate('template3')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card col-2 position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template4.png" class="w-100">
+    <button onclick="selectTemplate('template4')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card col-2 position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template5.png" class="w-100">
+    <button onclick="selectTemplate('template5')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card position-relative col-2bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template6.png" class="w-100">
+    <button onclick="selectTemplate('template6')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template7.png" class="w-100">
+    <button onclick="selectTemplate('template7')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/assests/template8.png" class="w-100">
+    <button onclick="selectTemplate('template8')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/template9.jpg" class="w-100">
+    <button onclick="selectTemplate('template9')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/template10.jpg" class="w-100">
+    <button onclick="selectTemplate('template10')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card position-relative position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/template11.jpg" class="w-100">
+    <button onclick="selectTemplate('template11')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+  <div class="template-card position-relative position-relative bg-white rounded shadow" style="width:240px;">
+    <img src="TEMPLATE/template12.jpg" class="w-100">
+    <button onclick="selectTemplate('template12')" class="btn btn-primary position-absolute top-50 start-50 translate-middle">Use this template</button>
+  </div>
+
+</div>
+</div>
+</main>
+
+<footer class="footer bg-dark text-light mt-5 p-4 rounded">
+
+  <div class="footer-top d-flex flex-wrap justify-content-around">
+    <div class="footer-column">
+      <h3>Get to Know Us</h3>
+      <a href="#" class="d-block text-light fs-5">About RAG</a>
+      <a href="#" class="d-block text-light fs-5">Careers</a>
+      <a href="#" class="d-block text-light fs-5">Press</a>
+      <a href="#" class="d-block text-light fs-5">RAG Blog</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Connect with Us</h3>
+      <a href="#" class="d-block text-light fs-5">Facebook</a>
+      <a href="#" class="d-block text-light fs-5">Twitter</a>
+      <a href="#" class="d-block text-light fs-5">LinkedIn</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Make with RAG</h3>
+      <a href="#" class="d-block text-light fs-5">Create Resume</a>
+      <a href="#" class="d-block text-light fs-5">Upload Templates</a>
+      <a href="#" class="d-block text-light fs-5">Contribute</a>
+      <a href="#" class="d-block text-light fs-5">Affiliate Program</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Let Us Help You</h3>
+      <a href="#" class="d-block text-light fs-5">Your Account</a>
+      <a href="#" class="d-block text-light fs-5">Support</a>
+      <a href="#" class="d-block text-light fs-5">FAQs</a>
+      <a href="#" class="d-block text-light fs-5">Contact Us</a>
+    </div>
+  </div>
+
+  <div class="footer-middle text-center mt-4">
+    <img src="image.png" class="footer-logo" style="height:40px;">
+  </div>
+
+  <div class="footer-services d-flex justify-content-center flex-wrap mt-3">
+    <a href="#" class="text-light mx-3 fs-5">RAG Web Tools</a>
+    <a href="#" class="text-light mx-3 fs-5">RAG Cloud</a>
+    <a href="#" class="text-light mx-3 fs-5">Resume AI</a>
+    <a href="#" class="text-light mx-3 fs-5">Interview Prep</a>
+    <a href="#" class="text-light mx-3 fs-5">RAG Music</a>
+  </div>
+
+  <div class="footer-bottom text-center mt-3 fs-5">
+    <p>© 2025 RAG Resume Builder | All Rights Reserved</p>
+    <p>
+      <a href="#" class="text-light">Conditions of Use & Sale</a> |
+      <a href="#" class="text-light">Privacy Notice</a> |
+      <a href="#" class="text-light">Cookies</a>
+    </p>
+  </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

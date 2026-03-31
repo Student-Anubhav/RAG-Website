@@ -1,0 +1,150 @@
+/* === Donna Stroupe (Mauve Sidebar) Styles === */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap');
+:root {
+    --sidebar-color: #d8c9c9; /* Mauve/Pinkish-Gray color from the image */
+    --accent-color: #5d5353; /* Darker brown/gray for text and accents */
+    --text-dark: #333;
+    --text-light: #5d5353;
+    --header-bg: #e9e0e0; /* Lighter mauve for header background */
+    --bullet-color: #a87e7e; /* Pinkish color for arrow bullets */
+}
+
+/* Base Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; line-height: 1.6; background-color: #f4f4f4; padding: 20px; }
+.resume-container { max-width: 800px; margin: 0 auto; background-color: #fff; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); display: flex; }
+.main-content { display: flex; width: 100%; }
+
+/* --- Left Sidebar (Mauve) --- */
+.sidebar { 
+    width: 35%; 
+    background-color: var(--sidebar-color); 
+    color: var(--text-dark); 
+    padding: 30px 30px 40px; 
+}
+
+/* Photo Area */
+.photo-area { 
+    text-align: center;
+    margin-bottom: 30px;
+}
+#profile-photo { 
+    width: 200px; 
+    height: 250px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 5px solid white; /* White border as seen in the image */
+    box-shadow: 0 0 0 2px var(--sidebar-color); /* To make the circle look detached from the background */
+}
+
+.sidebar .section { margin-top: 30px; }
+.sidebar .section-title { 
+    font-size: 0.9em; 
+    font-weight: 800; 
+    color: var(--accent-color); 
+    margin-bottom: 15px; 
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.profile p { 
+    font-size: 0.85em; 
+    line-height: 1.4; 
+    color: var(--text-light); 
+}
+
+/* Contact Section Icons and Text */
+.contact-me ul { list-style: none; font-size: 0.85em; }
+.contact-me li { margin-bottom: 10px; display: flex; align-items: center; }
+.contact-me li i { 
+    color: var(--accent-color); 
+    margin-right: 10px; 
+    width: 15px; 
+    text-align: center;
+}
+
+/* --- Right Main Area (White) --- */
+.main-area { 
+    width: 65%; 
+    padding: 0; 
+    background-color: white; 
+}
+
+/* Header with Name and Title (Mauve Background Strip) */
+.header { 
+    background-color: var(--header-bg); 
+    padding: 30px 40px; 
+    margin-bottom: 40px;
+}
+.header h1 { 
+    font-size: 2.2em; 
+    font-weight: 900; 
+    margin-bottom: 5px; 
+    letter-spacing: 2px; 
+    line-height: 1; 
+    color: var(--accent-color);
+}
+.header p { 
+    font-size: 1.1em; 
+    font-weight: 400; 
+    letter-spacing: 1px; 
+    color: var(--text-light);
+}
+
+.main-area .section { padding: 0 40px; margin-bottom: 35px; }
+
+/* Section Heading (Arrow Bullet) */
+.section-heading {
+    font-size: 1em;
+    font-weight: 800;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+.section-heading i {
+    color: var(--bullet-color); /* Pinkish arrow */
+    font-size: 1.2em;
+    margin-right: 10px;
+}
+
+/* Item details (Education, Experience, etc.) */
+.main-area .item { margin-bottom: 15px; }
+.main-area .item .school { 
+    font-size: 0.9em; 
+    font-weight: 800; 
+    color: var(--text-dark); 
+    margin-bottom: 2px;
+}
+.main-area .item .dates { 
+    font-size: 0.85em; 
+    color: var(--text-light); 
+    font-weight: 600;
+}
+.main-area .item .details { 
+    font-size: 0.85em; 
+    color: var(--text-light); 
+    margin-top: 2px;
+}
+
+/* Simple Lists (Language, Skills) */
+.main-area ul { 
+    list-style: none; 
+    font-size: 0.85em; 
+    color: var(--text-light);
+}
+.main-area ul li { margin-bottom: 5px; }
+
+
+/* === Responsive Design (for smaller screens) === */
+@media (max-width: 600px) {
+    .main-content { flex-direction: column; }
+    .sidebar, .main-area { width: 100%; padding: 20px; }
+    .header { padding: 20px; margin-bottom: 20px; }
+    .header h1 { font-size: 1.8em; }
+    .header p { font-size: 1em; }
+    .sidebar { padding: 30px; }
+    .main-area .section { padding: 0 20px; margin-bottom: 25px; }
+}
